@@ -1,0 +1,35 @@
+.navbar {
+  background: transparent;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 1rem 0;
+  transition: background 0.3s ease;
+}
+
+.navbar--searching {
+  background: rgba(0, 0, 0, 0.9) !important;
+}
+
+.navbar-brand {
+  color: #e50914 !important;
+  font-size: 1.8rem !important;
+  font-weight: 700 !important;
+  text-decoration: none;
+}
+
+.header__user-info {
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 1.5rem !important;
+  }
+  
+  .header__user-info {
+    display: none;
+  }
+}

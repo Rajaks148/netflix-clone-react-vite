@@ -35,6 +35,10 @@ const tmdb = {
     },
 
     // Search functionality
+
+    searchAll(query) {
+      return this.makeRequest('/search/multi', { query });
+    },
     searchMovies(query) {
     return this.makeRequest('/search/movie', { query });
     },
@@ -43,7 +47,7 @@ const tmdb = {
     return this.makeRequest('/search/tv', { query });
     },
 
-  // Updated endpoints with proper parameters
+
   getTrendingMovies() {
     return this.makeRequest('/trending/movie/week');
   },
@@ -78,7 +82,8 @@ const tmdb = {
 
   getMovieById(id) {
     return this.makeRequest(`/movie/${id}`);
-  }
+  },
+
 };
 
 export default tmdb;

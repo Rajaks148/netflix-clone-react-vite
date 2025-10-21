@@ -6,6 +6,7 @@ import Header from './components/Header';
 import Login from './pages/Login';
 import SignUp from './pages/SignUp';
 import Browse from './pages/Browse';
+import SearchResults from './pages/SearchResults';
 
 function AppContent() {
   const location = useLocation();
@@ -18,6 +19,7 @@ function AppContent() {
         <Route path="/" element={<Login />} />
         <Route path="/signup" element={<SignUp />} />
         <Route path="/browse" element={<Browse />} />
+        <Route path="/search" element={<SearchResults />} />
       </Routes>
     </div>
   );
